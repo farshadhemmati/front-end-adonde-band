@@ -6,6 +6,6 @@
     "esbenp.prettier-vscode",
     "bradlc.vscode-tailwindcss",
     "YoavBls.pretty-ts-errors",
-    "pflannery.vscode-versionlens"
+    "legalfina.npm-version-lens"
   ]
 }
